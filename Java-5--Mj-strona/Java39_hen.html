@@ -1,0 +1,32 @@
+<!DOCTYPE html> 
+<html lang="pl"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Hennig Z39</title> 
+</head>
+  <body> 
+
+
+
+<h1><font color="green">MENU</font></h1>
+<br>
+<h2><font color="red">1-CZERWONY</font></h2>
+<h2><font color="blue">2-NIEBIESKI</font></h2>
+
+    <input type="button" name="hennig" value="Oblicz" onclick="fun_hen()" /> 
+  <script> 
+    function fun_hen() { 
+      var x_hen = prompt("Podaj kolor", ""); 
+        if(x_hen == 1 || x_hen.toLowerCase() == "czerwony") { 
+  document.write('<h1 style="color:red;">wczytałeś kolor czerwony</h1><br />');}
+
+        else if(x_hen == 2 || x_hen.toLowerCase() == "niebieski") { 
+  document.write('<h6 style="color:blue;">wczytałeś kolor niebieski</h6><br />');  } 
+  } 
+ </script> 
+     
+ 
+   </body> 
+ </html> 
+<!--  Hennig Z39_JS  --> 
